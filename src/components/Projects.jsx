@@ -7,7 +7,7 @@ const Projects = () => {
       title: 'Project Management App', 
       desc: 'A robust full-stack project management tool featuring user authentication, task tracking, and interactive 3D elements.', 
       tags: ['React', 'Node.js', 'PostgreSQL', 'Spline'], 
-      live: 'https://project-management-app-nu-ten.vercel.app/auth', 
+      live: 'https://project-management-app-lrkb.vercel.app/auth', 
       github: 'https://github.com/akxshh3' 
     },
     { 
